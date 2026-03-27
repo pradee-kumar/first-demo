@@ -1,2 +1,3 @@
 # first-demo
-This is my Repository.
+This is my first Git Repository.
+Author - pradeep kumar
